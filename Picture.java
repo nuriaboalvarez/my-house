@@ -104,4 +104,12 @@ public class Picture
         }
     }
 
+     public void amanecer()
+    {
+        if (wall != null)   // only if it's painted already...
+        {
+            moon.makeInvisible();
+            sun.slowMoveVertical(-250);
+        }
+    }
 }
