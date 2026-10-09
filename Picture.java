@@ -16,6 +16,7 @@ public class Picture
     private Triangle roof;
     private Circle sun;
     private Circle moon;
+    private Square grass;
     /**
      * Constructor for objects of class Picture
      */
@@ -57,9 +58,21 @@ public class Picture
         
         
         moon = new Circle();
+        moon.makeInvisible();
         moon.changeSize(30);
         moon.moveHorizontal(-120);
         moon.changeColor("magenta");
+        
+        
+        grass = new Square();
+        grass.changeSize(500);
+        grass.moveVertical(140);
+        grass.changeColor("green");
+        grass.moveHorizontal(-310);
+        grass.makeVisible();
+        
+        
+        sun.slowMoveVertical(250);
         moon.makeVisible();
     }
 
@@ -90,4 +103,5 @@ public class Picture
             sun.changeColor("yellow");
         }
     }
+
 }
