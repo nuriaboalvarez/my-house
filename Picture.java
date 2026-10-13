@@ -17,6 +17,8 @@ public class Picture
     private Circle sun;
     private Circle moon;
     private Square grass;
+    private Person persona1;
+    private Person persona2;
     /**
      * Constructor for objects of class Picture
      */
@@ -72,6 +74,19 @@ public class Picture
         grass.makeVisible();
         
         
+        persona1 = new Person();
+        persona1.moveHorizontal(-300);
+        persona1.moveVertical(35);
+        persona1.makeVisible();
+        
+        
+        persona2 = new Person();
+        persona2.moveHorizontal(250);
+        persona2.moveVertical(35);
+        persona2.makeVisible();
+        
+        
+        
         sun.slowMoveVertical(250);
         moon.makeVisible();
     }
@@ -110,6 +125,8 @@ public class Picture
         {
             moon.makeInvisible();
             sun.slowMoveVertical(-250);
+            persona1.slowMoveHorizontal(150);
+            persona2.slowMoveHorizontal(-180);
         }
     }
 }
